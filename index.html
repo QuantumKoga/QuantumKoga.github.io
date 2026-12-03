@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio focused on software development, cybersecurity, open source and infrastructure.">
+  <meta name="theme-color" content="#0b0f0e">
+  <title>QuantumKoga — Software Development &amp; Cybersecurity</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="QuantumKoga home">
+      <span class="brand-mark">NJ</span><span>Norbert Janik</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">⌄</span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#experience">Experience</a><a href="#focus">Focus</a><a href="#technologies">Technologies</a>
+      <a href="#projects">Projects</a><a href="#certifications">Education</a><a href="#about">About me</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <div class="hero-content">
+      <div class="eyebrow"><span class="status-dot"></span>Cybersecurity / Software Development</div>
+      <h1>Engineering software.<span>Securing systems.</span><span class="accent-muted">Building infrastructure.</span></h1>
+      <p class="hero-copy">I'm Norbert Janik — a software developer focused on secure systems, Linux infrastructure, automation and open-source engineering. This is where I document what I build, learn and explore.</p>
+      <div class="button-row">
+        <a class="button button-primary" href="#projects">Explore my work</a>
+        <a class="button button-outline" href="https://github.com/QuantumKoga" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band" id="experience">
+    <div class="container section-pad">
+      <p class="eyebrow-text">Professional experience</p>
+      <div class="experience-list">
+        <article class="card experience-card">
+          <div class="card-heading">
+            <div><h2>Software Developer</h2><p class="company">Nokia</p><p class="meta">C++ · 5G Base Station Software · Radio Access Networks</p></div>
+            <span class="experience-length">6 years of experience</span>
+          </div>
+          <p>Developing C++ software for 5G base station systems at Nokia. Professional experience in telecommunications software, working in the domain of 5G Radio Access Networks and production-grade systems.</p>
+        </article>
+        <article class="card experience-card">
+          <div class="card-heading">
+            <div><h2>Doctoral Researcher</h2><p class="company">Wrocław University of Science and Technology</p><p class="meta">Quantum Physics · Scientific Computing · Research &amp; Teaching</p></div>
+            <span class="experience-length subtle">4 years</span>
+          </div>
+          <p>Conducted doctoral research in quantum physics, combining scientific problem-solving with computational methods and software development. Developed code for scientific computations and administered the computing servers used by the research group.</p>
+          <p>Alongside my research, I taught courses and classes in programming, numerical methods in physics, big data analytics, fundamentals of neural networks and advanced topics in algebra.</p>
+          <a class="text-link" href="/documents/NJ_thesis.pdf" target="_blank" rel="noopener noreferrer">Read doctoral dissertation (PDF) ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band" id="focus">
+    <div class="container section-pad">
+      <p class="eyebrow-text">What I work on</p><h2 class="section-title">Areas of focus</h2>
+      <div class="grid-two focus-grid">
+        <article class="card focus-card"><span class="number">01</span><h3>Cybersecurity</h3><p>Exploring security concepts, analyzing systems and documenting practical research.</p><div class="tags"><span>Security Research</span><span>Penetration testing</span><span>Defensive Security</span></div></article>
+        <article class="card focus-card"><span class="number">02</span><h3>Software Development</h3><p>Building software, exploring programming languages and contributing to open-source projects.</p><div class="tags"><span>Development</span><span>Open Source</span><span>Engineering</span></div></article>
+        <article class="card focus-card"><span class="number">03</span><h3>Infrastructure &amp; Homelab</h3><p>Designing and maintaining self-hosted infrastructure, networks and services.</p><div class="tags"><span>Linux</span><span>Networking</span><span>pfSense</span></div></article>
+        <article class="card focus-card"><span class="number">04</span><h3>Automation and AI</h3><p>Creating tools and scripts that simplify workflows and solve practical problems.</p><div class="tags"><span>Scripting</span><span>Automation</span><span>AI Tooling</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section-pad" id="technologies">
+    <p class="eyebrow-text">Tools of the trade</p><h2 class="section-title">Technologies &amp; tools</h2>
+    <p class="section-intro">A selection of technologies I have used across professional software development, personal projects and self-hosted infrastructure.</p>
+    <div class="grid-three tech-grid">
+      <article class="card tech-card"><h3>Security</h3><div class="tags"><span>Zabbix</span><span>Wazuh</span><span>Authentication</span><span>Pentesting</span><span>Network Segmentation</span></div></article>
+      <article class="card tech-card"><h3>Operating Systems</h3><div class="tags"><span>Linux</span><span>NixOS</span><span>Nix Flakes</span><span>Windows Active Directory</span></div></article>
+      <article class="card tech-card"><h3>Software Development</h3><div class="tags"><span>Git</span><span>C++</span><span>Python</span><span>databases</span><span>FastAPI</span><span>Rust</span></div></article>
+      <article class="card tech-card"><h3>Infrastructure &amp; Networking</h3><div class="tags"><span>pfSense</span><span>Proxmox</span><span>WireGuard</span><span>OpenWrt</span></div></article>
+      <article class="card tech-card"><h3>Desktop Engineering</h3><div class="tags"><span>Hyprland</span><span>Quickshell</span><span>QML</span><span>bash</span></div></article>
+      <article class="card tech-card"><h3>AI &amp; Tooling</h3><div class="tags"><span>Ollama</span><span>llama.cpp</span><span>Open WebUI</span><span>Custom Tooling</span></div></article>
+    </div>
+  </section>
+
+  <section class="container section-pad" id="projects">
+    <p class="eyebrow-text">Selected work</p>
+    <div class="section-heading-row"><div><h2 class="section-title">Projects &amp; experiments</h2><p class="section-intro">A selection of systems, tools and experiments built around software engineering, infrastructure and security.</p></div><a class="text-link" href="https://github.com/QuantumKoga?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all repositories ↗</a></div>
+    <div class="grid-two project-grid">
+      <article class="card project-card">
+        <div class="project-top"><span class="number">01</span><span class="category">SYSTEM ENGINEERING</span></div>
+        <button class="project-image-trigger" type="button" data-lightbox-src="/images/projects/nixos-architecture.png" data-lightbox-alt="NixOS flake architecture with ThinkPad, PC and AI system configurations" aria-label="Enlarge NixOS project image"><img src="/images/projects/nixos-architecture.png" alt="NixOS flake architecture with ThinkPad, PC and AI system configurations" loading="lazy"></button>
+        <h3>nixosFlake</h3><p>A modular, declarative NixOS configuration built to manage multiple machines from a single, reproducible codebase. Three distinct system profiles share reusable modules while keeping hardware-specific settings, desktop configuration and server workloads properly separated.</p>
+        <p class="project-details">Security is a first-class part of the configuration, with YubiKey integration, GPG-based SSH authentication, signed Git commits and smart-card support. Home Manager handles user-level configuration, while separate stable and unstable Nixpkgs channels provide flexibility without sacrificing consistency.</p>
+        <div class="tags"><span>NixOS</span><span>Nix Flakes</span><span>Home Manager</span><span>YubiKey</span><span>GPG</span></div>
+        <a class="text-link project-link" href="https://github.com/QuantumKoga/nixosFlake" target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+      </article>
+      <article class="card project-card">
+        <div class="project-top"><span class="number">02</span><span class="category">INFRASTRUCTURE &amp; SECURITY</span></div>
+        <button class="project-image-trigger" type="button" data-lightbox-src="/images/projects/hades-network.png" data-lightbox-alt="HADES homelab network topology" aria-label="Enlarge HADES project image"><img src="/images/projects/hades-network.png" alt="HADES homelab network topology" loading="lazy"></button>
+        <h3>HADES</h3><p>A self-hosted homelab built around network segmentation, controlled access and infrastructure transparency. HADES documents the architecture, services and security policies of an environment designed to keep user devices, servers, IoT and administrative access separated.</p>
+        <p class="project-details">The infrastructure uses a dedicated pfSense firewall for routing, VLANs and WireGuard VPN access, with Proxmox workloads treated as independently controlled network entities. The documentation also covers monitoring, logging, threat detection and planned infrastructure components, while deliberately excluding operational secrets.</p>
+        <div class="tags"><span>pfSense</span><span>Proxmox</span><span>WireGuard</span><span>VLAN</span><span>Homelab</span></div>
+        <a class="text-link project-link" href="https://github.com/QuantumKoga/hades" target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+      </article>
+      <article class="card project-card">
+        <div class="project-top"><span class="number">03</span><span class="category">DESKTOP ENVIRONMENT</span></div>
+        <button class="project-image-trigger" type="button" data-lightbox-src="/images/projects/dotfiles-desktop.png" data-lightbox-alt="Custom Linux desktop environment built with Hyprland and Quickshell" aria-label="Enlarge dotfiles project image"><img src="/images/projects/dotfiles-desktop.png" alt="Custom Linux desktop environment built with Hyprland and Quickshell" loading="lazy"></button>
+        <h3>dotfiles</h3><p>A complete, personally tailored Linux desktop environment designed around productivity, consistency and a cohesive user experience. The configuration brings together Hyprland, Quickshell and a collection of interconnected desktop applications.</p>
+        <p class="project-details">Quickshell provides the custom graphical layer, while dedicated configurations for applications such as Alacritty, CAVA and Matugen help create a unified environment. The repository keeps the desktop setup reproducible and easy to maintain through version-controlled configuration files.</p>
+        <div class="tags"><span>Hyprland</span><span>Quickshell</span><span>QML</span><span>Linux</span><span>Dotfiles</span></div>
+        <a class="text-link project-link" href="https://github.com/QuantumKoga/dotfiles" target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+      </article>
+      <article class="card project-card">
+        <div class="project-top"><span class="number">04</span><span class="category">AI &amp; EXPERIMENTATION</span></div>
+        <button class="project-image-trigger" type="button" data-lightbox-src="/images/projects/pokemon-ai-architecture.png" data-lightbox-alt="pokemon_ai architecture showing structured knowledge, data generation, FastAPI and Open WebUI" aria-label="Enlarge Pokémon AI project image"><img src="/images/projects/pokemon-ai-architecture.png" alt="pokemon_ai architecture showing structured knowledge, data generation, FastAPI and Open WebUI" loading="lazy"></button>
+        <h3>pokemon_ai</h3><p>An experimental knowledge platform exploring how local AI models can make better competitive team-building decisions in Pokémon Champions. Instead of relying on general model knowledge, the project provides structured, game-specific information through generated JSON databases and a read-only REST API.</p>
+        <p class="project-details">The platform collects and organizes Pokémon data, moves, abilities, items, regulations and competitive metagame statistics. A FastAPI service exposes this knowledge to AI tooling, with Open WebUI integration serving as an interface for experimentation. The long-term direction is a data-grounded assistant capable of analyzing teams and explaining its recommendations.</p>
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>databases</span><span>Local AI</span><span>Open WebUI</span></div>
+        <a class="text-link project-link" href="https://github.com/QuantumKoga/pokemon_ai" target="_blank" rel="noopener noreferrer">Explore repository ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-band" id="certifications">
+    <div class="container section-pad">
+      <p class="eyebrow-text">Continuous professional development</p><h2 class="section-title">Cybersecurity Education</h2>
+      <p class="section-intro wide">For three years, I have been systematically expanding my cybersecurity knowledge through Sekurak.Academy training. The programme spans a broad range of security disciplines, complementing my professional background in software engineering and my hands-on work with Linux systems and infrastructure. The diplomas below document my participation across six consecutive semesters.</p>
+      <div class="stats-grid">
+        <div class="card stat-card"><strong>247</strong><span>Hours of training</span></div>
+        <div class="card stat-card"><strong>6</strong><span>Semester diplomas</span></div>
+        <div class="card stat-card"><strong>2023–2026</strong><span>Continuous learning</span></div>
+      </div>
+      <div class="section-heading-row diploma-heading"><div><h3>Semester diplomas</h3><p class="meta">Official English-language records issued by Sekurak.Academy.</p></div><a class="text-link" href="https://lp.sekurak.academy/" target="_blank" rel="noopener noreferrer">Sekurak.Academy ↗</a></div>
+      <div class="grid-three diploma-grid">
+        <article class="card diploma-card"><div class="diploma-top"><h4>2026 · Semester 1</h4><span class="hours">28 hours</span></div><p>Consolidated record of cybersecurity training completed during this semester.</p><a class="text-link" href="/documents/education/sekurak-academy/2026-s1-en.pdf" target="_blank" rel="noopener noreferrer">View diploma (PDF) ↗</a></article>
+        <article class="card diploma-card"><div class="diploma-top"><h4>2025 · Semester 2</h4><span class="hours">50 hours</span></div><p>Consolidated record of cybersecurity training completed during this semester.</p><a class="text-link" href="/documents/education/sekurak-academy/2025-s2-en.pdf" target="_blank" rel="noopener noreferrer">View diploma (PDF) ↗</a></article>
+        <article class="card diploma-card"><div class="diploma-top"><h4>2025 · Semester 1</h4><span class="hours">39 hours</span></div><p>Consolidated record of cybersecurity training completed during this semester.</p><a class="text-link" href="/documents/education/sekurak-academy/2025-s1-en.pdf" target="_blank" rel="noopener noreferrer">View diploma (PDF) ↗</a></article>
+        <article class="card diploma-card"><div class="diploma-top"><h4>2024 · Semester 2</h4><span class="hours">43 hours</span></div><p>Consolidated record of cybersecurity training completed during this semester.</p><a class="text-link" href="/documents/education/sekurak-academy/2024-s2-en.pdf" target="_blank" rel="noopener noreferrer">View diploma (PDF) ↗</a></article>
+        <article class="card diploma-card"><div class="diploma-top"><h4>2024 · Semester 1</h4><span class="hours">47 hours</span></div><p>Consolidated record of cybersecurity training completed during this semester.</p><a class="text-link" href="/documents/education/sekurak-academy/2024-s1-en.pdf" target="_blank" rel="noopener noreferrer">View diploma (PDF) ↗</a></article>
+        <article class="card diploma-card"><div class="diploma-top"><h4>2023 · Semester 2</h4><span class="hours">40 hours</span></div><p>Consolidated record of cybersecurity training completed during this semester.</p><a class="text-link" href="/documents/education/sekurak-academy/2023-s2-en.pdf" target="_blank" rel="noopener noreferrer">View diploma (PDF) ↗</a></article>
+      </div>
+      <div class="topics-block"><p class="meta uppercase">Areas covered by the training programme</p><div class="tags"><span>Application Security</span><span>Network &amp; Infrastructure Security</span><span>Penetration Testing</span><span>Digital Forensics</span><span>Malware Analysis</span><span>OSINT &amp; Threat Intelligence</span><span>Security Operations</span><span>Cloud &amp; Enterprise Security</span><span>Cryptography &amp; Hardware Security</span></div></div>
+    </div>
+  </section>
+
+  <section class="section-band" id="about">
+    <div class="container section-pad"><div class="about-copy">
+      <p class="eyebrow-text">A little about me</p><h2 class="section-title">Curiosity-driven engineering.</h2>
+      <p>I have always been driven by the same question: <strong>how does this actually work?</strong> That curiosity has taken me through several areas of engineering, from computational physics and low-level software to Linux systems, infrastructure and, increasingly, cybersecurity. I am motivated less by collecting titles or credentials and more by the process of understanding difficult problems, building things, taking them apart and learning what makes them reliable.</p>
+      <p>My academic background includes doctoral research in quantum physics, culminating in a written dissertation. Alongside developing code for scientific computations, I also managed the computing servers used by my research group. It was an early opportunity to work across the boundary between software and the systems that make demanding workloads possible.</p>
+      <p>Today, I bring that systems-oriented mindset to my work at Nokia, where I develop C++ software for complex real-time 5G base station components, including the Packet Scheduler. My work also involves investigating difficult software defects, including complex issues reported by customers. I enjoy the challenge of tracing behaviour through intricate systems, understanding the underlying cause and turning that understanding into a robust fix.</p>
+      <p>Cybersecurity is the direction I am deliberately moving toward. What excites me most is understanding how systems can fail, where their trust boundaries lie and how they can be made more resilient. My experience in software development, Linux and infrastructure gives me a foundation to build on, while personal projects and continuous hands-on learning help me explore security from both the defensive and investigative sides.</p>
+      <p>I follow curiosity wherever it leads: sometimes that means exploring a new technology, sometimes debugging a problem that refuses to be obvious, and sometimes building an entire environment just to understand it better. This portfolio documents that journey — the systems I build, the problems I investigate and the skills I develop along the way.</p>
+    </div></div>
+  </section>
+
+  <section class="container section-pad" id="contact">
+    <div class="contact-panel"><p class="eyebrow-text">Get in touch</p><h2 class="section-title">Let's connect.</h2><p class="section-intro">Interested in my work, professional experience or have an interesting project in mind? Feel free to reach out.</p>
+      <div class="button-row"><a class="button button-primary" href="mailto:quantumkoga.stopped481@passinbox.com">Email me</a><a class="button button-outline" href="https://www.linkedin.com/in/norbert-janik-4698a321b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button button-outline" href="https://github.com/QuantumKoga" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button button-outline" href="/documents/Norbert_Janik_CV.pdf" target="_blank" rel="noopener noreferrer">Download CV (coming soon) ↗</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="container footer-inner"><p>© <span id="current-year">2026</span> QuantumKoga</p><a href="https://github.com/QuantumKoga" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+
+<dialog class="lightbox" id="project-lightbox" aria-label="Enlarged project image">
+  <div class="lightbox-inner"><button type="button" class="lightbox-close" aria-label="Close enlarged image">×</button><img id="lightbox-image" src="" alt=""></div>
+</dialog>
+</body>
+</html>
